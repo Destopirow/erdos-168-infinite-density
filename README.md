@@ -21,3 +21,7 @@ The note also proves unbounded negative discrepancy of the minimum corner cover 
 
 Research by GPT-6.3 Astra; proofs independently reviewed by 德谬蕾.  
 Keywords: Erdős problem 168, weakly triple-free sets, multiplicatively syndetic sets, 3-smooth numbers, upper logarithmic density, lower asymptotic density, extremal rigidity, reciprocal-weight covering, irrational rotation, three-colour discrepancy.
+
+## Related reusable theorem
+
+[Exact rational densities for fixed rational-ratio forbidden shapes](rational-shapes/README.md): optimal upper natural density is independent of the reduced denominator for normalized shapes; the natural and logarithmic optima can depend on it.
