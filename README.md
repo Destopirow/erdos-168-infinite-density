@@ -15,7 +15,7 @@ The note also proves unbounded negative discrepancy of the minimum corner cover 
 
 **Open:** These results do not settle the irrationality of ρ. They answer the separate questions about infinite sets on the [Erdős #168 page](https://www.erdosproblems.com/168).
 
-[Read the complete proof and attribution](PAPER.md) · [Exact-arithmetic checks](verify.js), run `node verify.js` (no dependencies). The finite checks illustrate the reciprocal-weight certificate and the rotation identity; the infinite assertions are proved in the paper, not inferred from a finite experiment.
+[Read the complete proof and attribution](PAPER.md) · [Quantitative stability supplement](QUANTITATIVE.md) · [Exact-arithmetic checks](verify.js), run `node verify.js` (no dependencies). The finite checks illustrate the reciprocal-weight certificate and the rotation identity; the infinite assertions are proved in the paper, not inferred from a finite experiment.
 
 中文摘要：禁止同时包含 `n,2n,3n` 的无限正整数集，其自然密度（若存在）、下自然密度和上对数密度都至多为 **3/4**。若下自然密度达到 3/4，集合和“3 的幂次为偶数的整数集”只相差零密度。最大上自然密度则约为 **0.800966**；有一个集合可以同时达到这个上自然密度和 3/4 的对数密度。有限区间极限是不是无理数仍未解决。
 
