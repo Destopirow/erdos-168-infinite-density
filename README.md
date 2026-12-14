@@ -27,3 +27,7 @@ Keywords: Erdős problem 168, weakly triple-free sets, multiplicatively syndetic
 [Exact rational densities for fixed rational-ratio forbidden shapes](rational-shapes/README.md): optimal upper natural density is independent of the reduced denominator for normalized shapes; the natural and logarithmic optima can depend on it.
 
 The [scaled version](rational-shapes/SCALED.md) proves exact rationality even with arbitrary integer prefactors, without claiming denominator independence in that larger setting.
+
+## Two-scale loss at the finite extremum
+
+[Exact two-scale law and certificates](TWO-SCALE.md): if the density in `[1,X]` approaches the finite optimum near 80.0966%, the density at a third of those endpoints has limsup below **70%** (a certified upper bound is 0.699078). The exact tradeoff is attained across those two cutoffs by a single infinite set, including with full logarithmic density 3/4. This does not determine the best lower density over *all* intermediate cutoffs and does not settle irrationality.
