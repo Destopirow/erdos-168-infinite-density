@@ -31,3 +31,7 @@ The [scaled version](rational-shapes/SCALED.md) proves exact rationality even wi
 ## Two-scale loss at the finite extremum
 
 [Exact two-scale law and certificates](TWO-SCALE.md): if the density in `[1,X]` approaches the finite optimum near 80.0966%, the density at a third of those endpoints has limsup below **70%** (a certified upper bound is 0.699078). The exact tradeoff is attained across those two cutoffs by a single infinite set, including with full logarithmic density 3/4. This does not determine the best lower density over *all* intermediate cutoffs and does not settle irrationality.
+
+## Four-point multiplicative corners
+
+[Exact four-point density theorem](FOUR-POINT.md): for pairwise coprime `2 ≤ p < q < ℓ`, the natural, lower natural and logarithmic optima for avoiding `{n,pn,qn,ℓn}` have a closed formula. In particular the stable density for `{n,2n,3n,5n}` is **61/72**, not the naive 5/6 parity bound. The finite-interval and upper-natural optima are strictly larger (the exact value of those optima is not asserted). Replay: `node verify-four-point.js`.
