@@ -198,12 +198,16 @@ as only the reverse corners of differing points can be affected.
 This controls the odd level as well. Sum the pair bounds over
 even c with factor $\ell^{-c}$.
 
-In particular maximal full logarithmic density forces
+In particular, **in the two unique ranges** ($\beta\ne0$), maximal
+full logarithmic density forces
 logarithmic-zero symmetric difference from the stated
 valuation-parity set; for equality merely as an upper
 logarithmic density, this assertion is along the maximizing
 subsequences. The constants are uniform over fibres because
-their shape and weights do not depend on r.
+their shape and weights do not depend on r. At $\beta=0$, the two
+covers above need not even agree modulo a zero-density set: for
+$(p,q,\ell)=(3,7,11)$ their avoiding complements both have natural and
+logarithmic density $11/12$, with symmetric difference of density $11/192$.
 
 **Ordinary quantitative rigidity.** In the same unique ranges,
 for every $0<\gamma<1$, an avoiding set with lower natural
@@ -218,8 +222,9 @@ and $L_x=-\log w_x$. The weighted linear estimate gives
 $\sum_x w_x|f_x(s)|\ll E(s)=\sum_x w_x f_x(s)$.
 The ordinary density assumption gives
 $F(s)=\sum_x w_xf_x(s-L_x)\le\eta/k$.
-These limits are justified by the same compact-interval
-$O(1/X)$ increment bound and geometric domination as for #168.
+For $t=e^s$ in a compact interval of $(0,\infty)$, the normalized
+count increment between $t$ and $u$ is $O(|t-u|+1/X)$.
+This and geometric domination justify the limits as in the #168 argument.
 
 For any $\theta\in(0,1)$ and $T$ sufficiently large depending
 only on $\theta$, Hölder in x gives
