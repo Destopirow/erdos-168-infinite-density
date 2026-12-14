@@ -65,7 +65,7 @@ the maximum smaller-prefix size among sets with full size $F(X)$.
 Independence of the fibres gives the exact finite identities
 $$
  F(\lambda X)-M_\lambda(X)
-     =\sum_{\substack{r\le X\$r,6)=1}}d_\lambda(X/r),\qquad
+     =\sum_{\substack{r\le X\\\gcd(r,6)=1}}d_\lambda(X/r),\qquad
  \frac{M_\lambda(X)}{\lambda X}\longrightarrow \rho-D(\lambda).
 $$
 For the limit, discard $r\le X/T$ and Riemann-sum the finitely

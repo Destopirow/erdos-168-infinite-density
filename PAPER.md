@@ -148,7 +148,7 @@ Summing over r with weight $1/r$ gives the harmonic identity
 $$
  \sum_{\substack{m\le x\\m\in C}}\frac1m
  =\frac14\log x+
-   \sum_{\substack{r\le x\$r,6)=1}}\frac{E_r}{r}+O(1).
+   \sum_{\substack{r\le x\\\gcd(r,6)=1}}\frac{E_r}{r}+O(1).
 $$
 To see the error is $O(1)$, augment each truncated fiber to its
 full reciprocal sum. The total discarded tail over all r is at
@@ -217,7 +217,7 @@ For any candidate divergent sequence $X_j\to\infty$, and each
 grid point $p$, put
 $$
  f_{p,j}(s)=\frac{3}{X_je^s}
- \sum_{\substack{r\le X_je^s\$r,6)=1}}
+ \sum_{\substack{r\le X_je^s\\\gcd(r,6)=1}}
  (1_{C_r}(p)-1_{C^0}(p)).
 $$
 Always $|f_{p,j}|\le3$, with fixed sign for each p. Passing to a

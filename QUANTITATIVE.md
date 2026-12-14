@@ -36,7 +36,7 @@ $$
 subsequence $X_j\to\infty$, let $f_p(s)$ be the limit of
 $$
  \frac{3}{X_j e^s}
- \sum_{\substack{r\le X_j e^s\$r,6)=1}}
+ \sum_{\substack{r\le X_j e^s\\\gcd(r,6)=1}}
        (1_{C_r}(p)-1_{C^0}(p)).
 $$
 The existence along a common subsequence follows from the local
