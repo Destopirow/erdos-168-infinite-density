@@ -25,3 +25,5 @@ Keywords: Erdős problem 168, weakly triple-free sets, multiplicatively syndetic
 ## Related reusable theorem
 
 [Exact rational densities for fixed rational-ratio forbidden shapes](rational-shapes/README.md): optimal upper natural density is independent of the reduced denominator for normalized shapes; the natural and logarithmic optima can depend on it.
+
+The [scaled version](rational-shapes/SCALED.md) proves exact rationality even with arbitrary integer prefactors, without claiming denominator independence in that larger setting.

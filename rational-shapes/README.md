@@ -14,3 +14,7 @@ For the exponent shape `{0,1,3}`, ratios `5/3` and `5/4` have the same largest u
 中文摘要：对同一约分公比的有限种指数禁形，几种极值密度都能精确算成分数。规范化后，最大上自然密度只由公比分子与指数形状决定；最大自然密度可以随分母变化。任意公共倍数、无限多禁形或多个独立公比不在这条分子不变性定理的范围内。
 
 Keywords: extremal density, forbidden multiplicative patterns, rational ratio, geometric progression, finite-state covering, discounted Bellman recurrence, ultimately periodic.
+
+## Arbitrary integer prefactors
+
+[Scaled-shape extension](SCALED.md) proves rationality and an equality decision for **every finite family** of multiplicative patterns supported on powers of one common reduced rational ratio, including arbitrary integer prefactors and singleton patterns. Numerator-only dependence does not extend to arbitrary prefactors. `node verify-scaled.js` independently checks the worked `19/26` example.
